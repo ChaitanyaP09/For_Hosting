@@ -1,10 +1,17 @@
 import React from 'react'
 import { social } from '../data'
-
+import image from '../assets/1.jpg'
 const Contacts = () => {
   return (
-    <section id='contact' className='bg-blue-950 text-white min-h-[700px] section '>
-      <div className='container mx-auto'>
+    <section id='contact' className='relative bg-blue-950 text-white min-h-[700px] section '>
+        <div className="absolute inset-0 z-0 opacity-10">
+            <img
+                src={image}
+                alt="Background"
+                className="w-full h-full object-cover"
+                />
+        </div>
+      <div className='relative z-10 text-white container mx-auto'>
         <h2 className='text-5xl font-sans font-extrabold mb-4 mt-4 text-center'>Contact Us</h2>
         
         <p className='max-w-[540px] mx-auto px-6 lg:px-0 mb-[64px] text-center'>
@@ -31,13 +38,14 @@ const Contacts = () => {
           </button>
         </form>
 
-        <div className='flex items-center justify-between max-w-[250px] mx-auto'>
-          {social.map((item, index) => (
-            <a href={item.href || '#'} key={index}>
-              <img src={item.icon} alt={`social-${index}`} />
-            </a>
-          ))}
+        <div className="absolute inset-0 z-0 opacity-10">
+        <img
+          src={image}
+          alt="Background"
+          className="w-full h-full object-cover filter blur-sm"
+        />
         </div>
+
       </div>
     </section>
   )

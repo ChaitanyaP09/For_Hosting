@@ -5,8 +5,19 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      keyframes: {
+        scroll: {
+          to: { transform: "translate(calc(-50% - 0.5rem))" }
+        }
+      },
+      animation: {
+        scroll: "scroll var(--animation-duration, 40s) linear infinite var(--animation-direction, forwards)"
+      },
+      transitionDuration: {
+        2000: '2000ms',
+      },
+    },
   },
   plugins: [],
 }
-
