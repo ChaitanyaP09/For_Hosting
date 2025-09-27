@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import img1 from '../assets/7.jpg';
-import img2 from '../assets/5.jpg';
-import img3 from '../assets/6.jpg';
+import img1 from '../assets/1.jpg';
+import img2 from '../assets/2.jpg';
+import img3 from '../assets/3.jpg';
 
 const images = [img1, img2, img3];
 
@@ -22,7 +22,7 @@ export default function ImageSlider() {
   };
 
   return (
-    <div id="home" className="relative w-full h-screen overflow-hidden">
+    <div id="home" className="relative w-full h-[60vh] md:h-[70vh] lg:h-[80vh] overflow-hidden">
       <div
         className="flex transition-transform duration-500 ease-in-out h-full"
         style={{ transform: `translateX(-${currentIndex * 100}%)` }}

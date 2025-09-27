@@ -16,7 +16,7 @@ const Navmob = () => {
   }, [isOpen]);
 
   return (
-    <nav className="lg:hidden relative z-50">
+    <nav className="lg:hidden relative z-50 ">
       {/* Open menu button */}
       <button
         onClick={() => setIsopen(true)}

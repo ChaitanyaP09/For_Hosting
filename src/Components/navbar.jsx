@@ -5,7 +5,7 @@ import { Link } from 'react-scroll';
 const Navbar = () => {
   return (
     <nav className='hidden lg:flex'>
-      <ul className='lg:flex space-x-6 font-body font-semibold text-sm text-primary'>
+      <ul className='lg:flex space-x-6 font-body font-semibold text-sm text-primary '>
         {navigation.map((item ,index)=> {
           return (
             <li key={index}>

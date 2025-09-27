@@ -16,7 +16,7 @@ const Header = () => {
 
   return (
     <header
-      className={`w-full fixed z-10 transition-all duration-300 flex items-center h-16 lg:h-20 ${
+      className={`w-full z-10 fixed transition-all duration-300 flex items-center h-16 lg:h-20 ${
         bg ? 'bg-white shadow-md py-2 lg:py-4' : 'py-4 lg:py-6'
       }`}
     >

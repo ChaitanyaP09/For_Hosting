@@ -9,15 +9,21 @@ import Careers from './Components/Careers'
 import Preloader from './Components/Preloader'
 import DisclaimerModal from './Components/Disclaimer'
 import Movingcards from './Components/InfiniteMovingCardsDemo'
+import SliderDemo from './Components/sliderimpi'
+import ImageSlider from './Components/Image'
+
 function App() {
   return (
     <div>
       <Preloader/>
       <DisclaimerModal/>
       <Header/>
+      <div className="pt20 lg:pt-24"></div>
+      {/* <SliderDemo/> */}
+      <ImageSlider/>
+      <Movingcards/>
       <Banner/>
       <Skills/>
-      <Movingcards/>
       <Careers/>
       <Contact/>
       <Footer/>
