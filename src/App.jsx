@@ -11,6 +11,8 @@ import DisclaimerModal from './Components/Disclaimer'
 import Movingcards from './Components/InfiniteMovingCardsDemo'
 import SliderDemo from './Components/sliderimpi'
 import ImageSlider from './Components/Image'
+import FoundersJourney from './Components/journey'
+import { CardHoverEffectDemo } from './Components/card_hover_demo'
 
 function App() {
   return (
@@ -21,9 +23,11 @@ function App() {
       <div className="pt20 lg:pt-24"></div>
       {/* <SliderDemo/> */}
       <ImageSlider/>
-      <Movingcards/>
-      <Banner/>
-      <Skills/>
+      <CardHoverEffectDemo/>
+      {/* <Movingcards/> */}
+      <FoundersJourney/>
+      {/* <Banner/> */}
+      {/* <Skills/> */}
       <Careers/>
       <Contact/>
       <Footer/>

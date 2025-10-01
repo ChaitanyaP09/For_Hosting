@@ -1,0 +1,79 @@
+import React from "react";
+
+const FoundersJourney = () => {
+  return (
+    <section className="bg-[#fdfbf8] py-16">
+      {/* Container */}
+      <div className="max-w-5xl mx-auto px-4">
+        {/* Heading */}
+        <h2 className="text-4xl font-bold text-center mb-12">
+          Our Founder’s Journey
+        </h2>
+
+        {/* Founder Section */}
+        <div className="flex flex-col md:flex-row items-center md:items-start gap-10">
+          {/* Image */}
+          <div className="flex-shrink-0">
+            <img
+              src="/founder.jpg"
+              alt="Founder"
+              className="w-56 h-56 object-cover rounded-full border-4 border-gray-200 shadow-md"
+            />
+          </div>
+
+          {/* Content */}
+          <div className="flex-1">
+            <h3 className="text-2xl font-semibold mb-3">Adv. Vedang Ashtekar</h3>
+            <p className="text-gray-700 mb-8 leading-relaxed">
+              A visionary leader with a passion for justice, Adv. Ashtekar
+              founded Verdict Venture & Associates to deliver innovative legal
+              solutions.
+            </p>
+
+            {/* Timeline */}
+            <div className="space-y-8 border-l-2 border-gray-300 pl-6 relative">
+              {/* Timeline Item 1 */}
+              <div className="relative">
+                <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
+                <h4 className="font-semibold text-lg">
+                  2008: Education Foundation
+                </h4>
+                <p className="text-gray-600">
+                  LL.M. in Cyber Law – Mumbai University <br />
+                  Post Graduate Diploma in Para-Legal Practices
+                </p>
+              </div>
+
+              {/* Timeline Item 2 */}
+              <div className="relative">
+                <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
+                <h4 className="font-semibold text-lg">
+                  2010: Early Career & Specialization
+                </h4>
+                <p className="text-gray-600">
+                  Focus on Forensic & Corporate Law <br />
+                  Certificate in Mediation & Arbitration
+                </p>
+              </div>
+
+              {/* Timeline Item 3 */}
+              <div className="relative">
+                <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
+                <h4 className="font-semibold text-lg">
+                  2015: Founding Verdict Venture
+                </h4>
+                <p className="text-gray-600">
+                  Established firm with a committed ethical advocacy.
+                  <br />
+                  Expanded practice areas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default FoundersJourney;
