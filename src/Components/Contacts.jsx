@@ -11,7 +11,7 @@ const Contacts = () => {
                 className="w-full h-full object-cover"
                 />
         </div>
-      <div className='relative z-10 text-white container mx-auto'>
+      <div className='relative z-10 text-white container mx-auto pt-10'>
         <h2 className='text-5xl font-sans font-extrabold mb-4 mt-4 text-center'>Contact Us</h2>
         
         <p className='max-w-[540px] mx-auto px-6 lg:px-0 mb-[64px] text-center'>
@@ -19,16 +19,22 @@ const Contacts = () => {
         </p>
 
         <form className='px-8 lg:px-0 max-w-[600px] mx-auto flex flex-col space-y-6 mb-[46px]'>
-          <input 
-            className='w-full px-4 py-3 rounded-lg text-black' 
-            placeholder='Full Name' 
-            type="text" 
-          />
-          <input 
-            className='w-full px-4 py-3 rounded-lg text-black' 
-            placeholder='Email Address' 
-            type="email" 
-          />
+          
+          {/* --- HORIZONTAL NAME AND EMAIL FIELDS --- */}
+          <div className='flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6'>
+            <input 
+              className='w-full md:w-1/2 px-4 py-3 rounded-lg text-black' 
+              placeholder='Full Name' 
+              type="text" 
+            />
+            <input 
+              className='w-full md:w-1/2 px-4 py-3 rounded-lg text-black' 
+              placeholder='Email Address' 
+              type="email" 
+            />
+          </div>
+          {/* -------------------------------------- */}
+
           <textarea 
             className='w-full px-4 py-3 rounded-lg h-32 resize-none text-black' 
             placeholder='Message'

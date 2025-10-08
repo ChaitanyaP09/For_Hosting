@@ -30,13 +30,17 @@ export const navigation = [
     href: 'home',
   },
   {
-    name: 'What we do',
+    name: 'Areas of Practice',
     href: 'skills',
   },
-  // {
-  //   name: 'Our team',
-  //   href: 'team',
-  // },
+  {
+    name : 'About Us',
+    href : 'founder',
+  },
+  {
+    name : 'Careers',
+    href : 'career',
+  },
   {
     name: 'Contact us',
     href: 'contact',

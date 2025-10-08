@@ -1,4 +1,5 @@
 import React from "react";
+import founder from "../assets/Founder.jpeg"
 
 const FoundersJourney = () => {
   return (
@@ -15,7 +16,7 @@ const FoundersJourney = () => {
           {/* Image */}
           <div className="flex-shrink-0">
             <img
-              src="/founder.jpg"
+              src = {founder}
               alt="Founder"
               className="w-56 h-56 object-cover rounded-full border-4 border-gray-200 shadow-md"
             />
@@ -35,37 +36,39 @@ const FoundersJourney = () => {
               {/* Timeline Item 1 */}
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
-                <h4 className="font-semibold text-lg">
-                  2008: Education Foundation
-                </h4>
+                <h4 className="font-semibold text-lg">B.A LL.B</h4>
                 <p className="text-gray-600">
-                  LL.M. in Cyber Law – Mumbai University <br />
-                  Post Graduate Diploma in Para-Legal Practices
+                  Marathwada Mitra Mandal's Shankar Rao Chavan Law College
                 </p>
               </div>
 
               {/* Timeline Item 2 */}
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
-                <h4 className="font-semibold text-lg">
-                  2010: Early Career & Specialization
-                </h4>
-                <p className="text-gray-600">
-                  Focus on Forensic & Corporate Law <br />
-                  Certificate in Mediation & Arbitration
-                </p>
+                <h4 className="font-semibold text-lg">LL.M in Business Law</h4>
+                <p className="text-gray-600">MIT WPU</p>
               </div>
 
               {/* Timeline Item 3 */}
               <div className="relative">
                 <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
                 <h4 className="font-semibold text-lg">
-                  2015: Founding Verdict Venture
+                  Diploma in Para-Legal Practices
                 </h4>
                 <p className="text-gray-600">
-                  Established firm with a committed ethical advocacy.
-                  <br />
-                  Expanded practice areas.
+                  Indian Institution of Legal Studies <br />
+                  New Delhi, India
+                </p>
+              </div>
+
+              {/* Timeline Item 4 */}
+              <div className="relative">
+                <div className="absolute -left-4 top-0 w-3 h-3 bg-gray-700 rounded-full"></div>
+                <h4 className="font-semibold text-lg">Diploma in Cyber Law</h4>
+                <p className="text-gray-600">
+                  Asian School of Cyber Law (Correspondence)<br />
+                  Mumbai, Maharashtra <br />
+                  Affiliated to Government Law College, Mumbai
                 </p>
               </div>
             </div>
