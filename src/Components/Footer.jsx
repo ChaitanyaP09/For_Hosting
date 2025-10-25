@@ -41,8 +41,8 @@ const Footer = () => {
                             Verdict is a full-service law firm which provides effective, strategic and comprehensive legal solutions to its clients across all sectors through a multidimensional approach.
                         </p>
                     </div>
-
-                    {/* Column 2: Quick Links */}
+{/* 
+                    Column 2: Quick Links
                     <div className="w-full sm:w-1/2 md:w-auto">
                         <h3 className="text-white font-bold text-lg mb-4">Quick Links</h3>
                         <ul className="space-y-2 text-sm">
@@ -57,10 +57,10 @@ const Footer = () => {
                                 </li>
                             ))}
                         </ul>
-                    </div>
-
-                    {/* Column 3: Our Policies (With Watermark Effect) */}
-                    <div className="w-full sm:w-1/2 md:w-auto relative overflow-hidden">
+                    </div> */}
+{/* 
+                    Column 3: Our Policies (With Watermark Effect) */} 
+                    {/* <div className="w-full sm:w-1/2 md:w-auto relative overflow-hidden">
                         <h3 className="text-white font-bold text-lg mb-4 relative z-10">Our Policies</h3>
                         <ul className="space-y-2 text-sm relative z-10">
                             {policies.map((link) => (
@@ -75,13 +75,13 @@ const Footer = () => {
                             ))}
                         </ul>
                         {/* Watermark/Stamp Placeholder (Achieved with a very transparent pseudo-element or text) */}
-                        <div 
+                        {/* <div 
                             className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-9xl font-extrabold text-white/5 opacity-5 pointer-events-none"
                             style={{ transform: 'translate(-50%, -50%) rotate(-30deg)', whiteSpace: 'nowrap', fontSize: '6rem' }}
                         >
                             VERDICT LAW
                         </div>
-                    </div>
+                    </div> */}
 
                     {/* Column 4: Contact Us */}
                     <div className="w-full md:w-4/12 lg:w-3/12">

@@ -17,6 +17,11 @@ export default {
       transitionDuration: {
         2000: '2000ms',
       },
+      fontFamily: {
+        brand: ['Marcellus SC', 'serif'],
+        heading: ['Playfair Display', 'serif'],
+        body: ['IBM Plex Sans', 'sans-serif'],
+      },
     },
   },
   plugins: [],

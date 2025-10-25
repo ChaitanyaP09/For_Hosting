@@ -74,22 +74,21 @@ export const navigation = [
 // NOTE: You must ensure Skill1, Skill2, etc., are imported correctly.
 
 export const skills = [
-  {
-    icon: Skill1,
-    title: 'Criminal Law Practice',
+   {
+    icon: Skill6,
+    title: 'Banking & Debt Recovery',
     description:
-      'Dedicated to protecting the legal rights of individuals in criminal matters. We provide expert representation in bail applications (regular and anticipatory), criminal trials, quashing of FIRs, and appellate criminal litigation before various courts and high courts. Our team ensures diligent, result-oriented criminal defense.',
-    fullDescription: `At our firm, we understand that facing criminal charges can be one of the most challenging experiences in a person’s life. Our Criminal Law Practice is dedicated to protecting the rights, liberty, and reputation of our clients with utmost diligence, discretion, and integrity. We combine strategic legal expertise with practical experience to provide effective representation at every stage of criminal proceedings.
-      Our team has extensive experience in handling a wide range of criminal matters, from preventive remedies to complex trials. We regularly advise and represent clients in:
-      Offences under Section 138 of the Negotiable Instruments Act (Cheque Bounce Cases)
-      Bail and Anticipatory Bail Applications
-      Matters relating to cheating, criminal breach of trust, and misappropriation
-      White-collar crimes and financial frauds
-      Cybercrime offences
-      Offences under the Indian Penal Code and Special Legislations
-      We appear before trial courts, sessions courts, and High Courts, offering end-to-end support — from filing complaints, drafting applications, and arguing bail matters, to conducting full-fledged trials and appeals. Our approach is client-centric, ensuring personalized strategies tailored to the facts of each case.
-      We pride ourselves on our ability to act swiftly in urgent situations, such as securing interim reliefs and protecting our clients from unnecessary harassment. Our lawyers emphasize not only strong courtroom advocacy but also effective pre-litigation advice to minimize risks and safeguard interests.
-      Whether you are an individual, a professional, or a business entity, our Criminal Law team is committed to standing by your side, ensuring that your rights are protected and your voice is heard.`,
+      'Strategic counsel on loan structuring, regulatory compliance, and financial litigation to ensure secure and compliant transactions.We also offer robust representation before the Debt Recovery Tribunal (DRT), assisting banks, financial institutions, and borrowers in recovery proceedings and settlement negotiations.',
+    fullDescription: `Our Banking and Debt Recovery Practice is designed to serve the needs of both financial institutions and borrowers with equal competence. With deep domain knowledge of banking laws and recovery mechanisms, we provide effective solutions for disputes arising under loan transactions, enforcement actions, and recovery proceedings.
+      We regularly represent clients before Debt Recovery Tribunals (DRTs) across Maharashtra and the Debt Recovery Appellate Tribunal (DRAT), Mumbai, handling matters from initiation to final resolution. Our expertise extends to:
+      Proceedings under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002
+      Applications under Section 14 before Chief Judicial Magistrates across Maharashtra for possession of secured assets
+      Defending borrowers against coercive recovery actions
+      Advising and representing banks, NBFCs, and financial institutions in enforcement and recovery proceedings
+      Civil recovery suits and execution proceedings before civil courts
+      Our firm is known for its pan-Maharashtra presence, where we efficiently handle Section 14 possession matters across all districts. With a balance of borrower- and bank-side representation, we bring a holistic perspective to debt recovery disputes, ensuring pragmatic solutions for both enforcement and defense.
+      In every case, we combine procedural precision with strategic advice, whether it is securing possession of assets, challenging recovery actions, or negotiating structured settlements. Our approach focuses on safeguarding our clients’ financial and legal interests while ensuring compliance with regulatory frameworks.
+      With a strong track record in both contentious and non-contentious banking work, our Banking & Debt Recovery Practice stands as a trusted partner for individuals, corporations, and financial institutions alike.`,
   },
   {
     icon: Skill2,
@@ -155,21 +154,23 @@ export const skills = [
       With a focus on efficiency, precision, and risk management, our Corporate & Commercial Law Practice acts as a trusted partner to businesses of all sizes — from startups to established corporations.`,
   },
   {
-    icon: Skill6,
-    title: 'Banking & Debt Recovery',
+    icon: Skill1,
+    title: 'Criminal Law Practice',
     description:
-      'Strategic counsel on loan structuring, regulatory compliance, and financial litigation to ensure secure and compliant transactions.We also offer robust representation before the Debt Recovery Tribunal (DRT), assisting banks, financial institutions, and borrowers in recovery proceedings and settlement negotiations.',
-    fullDescription: `Our Banking and Debt Recovery Practice is designed to serve the needs of both financial institutions and borrowers with equal competence. With deep domain knowledge of banking laws and recovery mechanisms, we provide effective solutions for disputes arising under loan transactions, enforcement actions, and recovery proceedings.
-      We regularly represent clients before Debt Recovery Tribunals (DRTs) across Maharashtra and the Debt Recovery Appellate Tribunal (DRAT), Mumbai, handling matters from initiation to final resolution. Our expertise extends to:
-      Proceedings under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002
-      Applications under Section 14 before Chief Judicial Magistrates across Maharashtra for possession of secured assets
-      Defending borrowers against coercive recovery actions
-      Advising and representing banks, NBFCs, and financial institutions in enforcement and recovery proceedings
-      Civil recovery suits and execution proceedings before civil courts
-      Our firm is known for its pan-Maharashtra presence, where we efficiently handle Section 14 possession matters across all districts. With a balance of borrower- and bank-side representation, we bring a holistic perspective to debt recovery disputes, ensuring pragmatic solutions for both enforcement and defense.
-      In every case, we combine procedural precision with strategic advice, whether it is securing possession of assets, challenging recovery actions, or negotiating structured settlements. Our approach focuses on safeguarding our clients’ financial and legal interests while ensuring compliance with regulatory frameworks.
-      With a strong track record in both contentious and non-contentious banking work, our Banking & Debt Recovery Practice stands as a trusted partner for individuals, corporations, and financial institutions alike.`,
+      'Dedicated to protecting the legal rights of individuals in criminal matters. We provide expert representation in bail applications (regular and anticipatory), criminal trials, quashing of FIRs, and appellate criminal litigation before various courts and high courts. Our team ensures diligent, result-oriented criminal defense.',
+    fullDescription: `At our firm, we understand that facing criminal charges can be one of the most challenging experiences in a person’s life. Our Criminal Law Practice is dedicated to protecting the rights, liberty, and reputation of our clients with utmost diligence, discretion, and integrity. We combine strategic legal expertise with practical experience to provide effective representation at every stage of criminal proceedings.
+      Our team has extensive experience in handling a wide range of criminal matters, from preventive remedies to complex trials. We regularly advise and represent clients in:
+      Offences under Section 138 of the Negotiable Instruments Act (Cheque Bounce Cases)
+      Bail and Anticipatory Bail Applications
+      Matters relating to cheating, criminal breach of trust, and misappropriation
+      White-collar crimes and financial frauds
+      Cybercrime offences
+      Offences under the Indian Penal Code and Special Legislations
+      We appear before trial courts, sessions courts, and High Courts, offering end-to-end support — from filing complaints, drafting applications, and arguing bail matters, to conducting full-fledged trials and appeals. Our approach is client-centric, ensuring personalized strategies tailored to the facts of each case.
+      We pride ourselves on our ability to act swiftly in urgent situations, such as securing interim reliefs and protecting our clients from unnecessary harassment. Our lawyers emphasize not only strong courtroom advocacy but also effective pre-litigation advice to minimize risks and safeguard interests.
+      Whether you are an individual, a professional, or a business entity, our Criminal Law team is committed to standing by your side, ensuring that your rights are protected and your voice is heard.`,
   },
+ 
 ];
 // // team data
 // export const team = [

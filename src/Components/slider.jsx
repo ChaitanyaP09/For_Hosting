@@ -45,19 +45,19 @@ function CustomCarousel({ children }) {
       onMouseEnter={AutoPlayStop}
       onMouseLeave={AutoPlayStart}
     >
-      {/* SLIDES */}
       <div
         className="flex transition-transform duration-1000 ease-in-out"
         style={{ transform: `translateX(-${activeIndex * 100}%)` }}
       >
         {children.map((item, index) => (
-          <div key={index} className="min-w-full">
-            {item}
+          <div key={index} className="min-w-full flex justify-center items-center">
+            {React.cloneElement(item, {
+              className: `${item.props.className || ""} h-[60%] object-contain`,
+            })}
           </div>
         ))}
       </div>
 
-      {/* DOTS */}
       <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex space-x-3">
         {children.map((_, index) => (
           <button
@@ -73,7 +73,6 @@ function CustomCarousel({ children }) {
         ))}
       </div>
 
-      {/* NAV BUTTONS */}
       <button
         className="absolute left-3 top-1/2 -translate-y-1/2 
                    text-gray-700 bg-white/70 rounded-full shadow-md 

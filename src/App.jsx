@@ -10,8 +10,8 @@ import Contact from "./Components/Contacts";
 import BackToTopBtn from "./Components/BackToTopBtn";
 
 // NEW imports
-import SkillsGrid from "./Components/SKillsGrid";
-import SkillDetail from "./Components/SKillDetail";
+import SkillsGrid from "./Components/Skills/SKillsGrid";
+import SkillDetail from "./Components/Skills/SKillDetail";
 
 function App() {
   return (
